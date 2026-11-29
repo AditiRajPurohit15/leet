@@ -22,8 +22,7 @@ class Solution {
         int right=height(root.right);
 
         dia=Math.max(dia,left+right);
-
-        return 1+Math.max(left,right);
+        return 1+ Math.max(left,right);
     }
     public int diameterOfBinaryTree(TreeNode root) {
         height(root);
